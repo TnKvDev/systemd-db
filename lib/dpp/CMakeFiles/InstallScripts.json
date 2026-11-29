@@ -1,0 +1,14 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/tnky/projects/org/systemd-cpp/lib/dpp/cmake_install.cmake",
+		"/home/tnky/projects/org/systemd-cpp/lib/dpp/library/cmake_install.cmake",
+		"/home/tnky/projects/org/systemd-cpp/lib/dpp/library/mlspp/cmake_install.cmake",
+		"/home/tnky/projects/org/systemd-cpp/lib/dpp/library/mlspp/lib/cmake_install.cmake",
+		"/home/tnky/projects/org/systemd-cpp/lib/dpp/library/mlspp/lib/bytes/cmake_install.cmake",
+		"/home/tnky/projects/org/systemd-cpp/lib/dpp/library/mlspp/lib/hpke/cmake_install.cmake",
+		"/home/tnky/projects/org/systemd-cpp/lib/dpp/library/mlspp/lib/tls_syntax/cmake_install.cmake",
+		"/home/tnky/projects/org/systemd-cpp/lib/dpp/library/mlspp/lib/mls_vectors/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
